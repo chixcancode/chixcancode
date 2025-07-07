@@ -1,5 +1,5 @@
 ### Hi there 👋
-
+ 🔭 I’m currently working as a Principal Engineering Manager at Microsoft leading a high-impact team of engineers helping the worlds largest customers build and scale solutions on Azure.
 <!--
 **chixcancode/chixcancode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
